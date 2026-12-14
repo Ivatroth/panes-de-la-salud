@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Los panes de la salud: 32 panes caseros sin trigo común</title>
+<meta name="claude:search" content="Página de ventas del recetario digital Los panes de la salud: 32 panes caseros sin trigo común, con 4 bonos. Compara la etiqueta de un pan industrial con la de uno casero, deja elegir un tipo de pan y consultar errores al hornear, y lleva a la compra.">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Recetario digital con 32 panes caseros sin trigo común ni ultraprocesados: sin gluten, bajos en carbohidratos e integrales. Incluye 4 bonos. USD 17.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="El pan de bolsa lleva 16 ingredientes. El tuyo lleva 7.">
+<meta property="og:description" content="32 panes caseros sin trigo común ni ultraprocesados, con solución para cada error. Libro digital + 4 bonos.">
+<meta property="og:url" content="https://creandoconciencia.shop/">
+<meta property="og:image" content="https://creandoconciencia.shop/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://creandoconciencia.shop/">
+<meta name="theme-color" content="#F5B428">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/petrona-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sofia-sans-extra-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Petrona";font-weight:400 900;font-display:swap;src:url(fonts/petrona-latin.woff2) format("woff2")}
+@font-face{font-family:"Petrona";font-style:italic;font-weight:400 900;font-display:swap;src:url(fonts/petrona-italic-latin.woff2) format("woff2")}
+@font-face{font-family:"Archivo";font-weight:400 900;font-display:swap;src:url(fonts/archivo-latin.woff2) format("woff2")}
+@font-face{font-family:"Etiqueta";font-weight:400 900;font-display:swap;src:url(fonts/sofia-sans-extra-condensed-latin.woff2) format("woff2")}
+:root{
+  --yema:#F5B428; --corteza:#3A1F0D; --corteza-2:#4E2C14; --terra:#B4481C; --miga:#FFFBF2; --avena:#F1E2C4;
+  --sg:#3F5A38; --lc:#9C4420; --al:#7C520A;
+  --tinta:#2B1708; --suave:#6A5140;
+  --serif:"Petrona",Georgia,serif; --sans:"Archivo","Segoe UI",Arial,sans-serif; --etq:"Etiqueta","Arial Narrow",sans-serif;
+  --lado:clamp(20px,5vw,80px); --sal:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--miga);color:var(--tinta);font:400 1.0625rem/1.6 var(--sans);overflow-x:clip}
+::selection{background:var(--corteza);color:var(--yema)}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.02;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(2.3rem,5.2vw,4.5rem)}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:.08em}
+.ancho{max-width:1440px;margin:0 auto;padding-inline:var(--lado)}
+.sec{padding-block:clamp(72px,10vw,144px)}
+.guia{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.55;max-width:36em}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.7em;min-height:60px;padding:.95em 1.5em;border-radius:10px;border:0;
+  font:700 1.125rem/1.2 var(--sans);text-decoration:none;text-align:center;cursor:pointer;background:var(--corteza);color:#FFF6E2;transition:background .25s,transform .35s var(--sal)}
+.btn svg{flex:none;width:20px;height:20px;transition:transform .35s var(--sal)}
+.btn:hover{background:#1F0F05}.btn:hover svg{transform:translateX(5px)}.btn:active{transform:scale(.98)}
+.btn.claro{background:var(--yema);color:var(--corteza)}.btn.claro:hover{background:#FFC94F}
+
+/* ---------- portada: la etiqueta ---------- */
+.portada{background:var(--yema);color:var(--corteza);position:relative;overflow:hidden;min-height:100svh;display:flex;flex-direction:column}
+.barra{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px var(--lado) 0}
+.marca{font:800 1.3rem/1 var(--serif);text-decoration:none;letter-spacing:-.01em}
+.marca i{font-weight:500}
+.barra a:last-child{font-weight:600;font-size:1rem;padding:10px 0}
+.lista{padding:clamp(16px,2.6vh,30px) var(--lado) 0}
+.lista p{font:900 clamp(2.05rem,min(5.35vw,7.5vh),6.4rem)/.9 var(--etq);text-transform:uppercase;letter-spacing:-.012em;text-wrap:wrap}
+.lista .que{font:600 1rem/1.4 var(--sans);text-transform:none;letter-spacing:0;margin-bottom:8px}
+.lista s{text-decoration:none;-webkit-box-decoration-break:slice;box-decoration-break:slice;
+  background:linear-gradient(var(--terra),var(--terra)) 0 48%/100% .13em no-repeat;color:rgb(58 31 13/.5)}
+.anim .lista s{animation:tachar .42s var(--sal) both;animation-delay:calc(.5s + var(--i)*.13s)}
+@keyframes tachar{from{background-size:0 .13em;color:var(--corteza)}}
+.frente{flex:1;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);align-items:end;padding:clamp(16px,2.6vh,40px) var(--lado) clamp(24px,4vh,48px);gap:24px}
+.frente h1{font-size:clamp(2.35rem,min(3.9vw,6.6vh),4.4rem);line-height:.98}
+.frente h1 span{display:block}
+.frente .guia{margin:14px 0 20px;max-width:31em;font-weight:500;font-size:clamp(1.05rem,1.35vw,1.2rem);line-height:1.45}
+.accion{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.accion small{font-size:1rem;line-height:1.35;font-weight:500}
+.pan{position:relative;align-self:end}
+.pan img{position:absolute;right:calc(var(--lado)*-.6);bottom:calc(clamp(28px,4.5vh,48px)*-.35);width:min(50vw,80vh,900px);max-width:none;filter:drop-shadow(0 26px 22px rgb(58 31 13/.38))}
+.sellos{display:flex;gap:8px;position:absolute;right:0;bottom:0;z-index:2}
+.sello{--s:104px;width:var(--s);height:var(--s);display:grid;place-items:center;text-align:center;background:var(--miga);clip-path:polygon(29.3% 0,70.7% 0,100% 29.3%,100% 70.7%,70.7% 100%,29.3% 100%,0 70.7%,0 29.3%);position:relative;flex:none}
+.sello::before{content:"";position:absolute;inset:4px;background:var(--corteza);clip-path:polygon(29.3% 0,70.7% 0,100% 29.3%,100% 70.7%,70.7% 100%,29.3% 100%,0 70.7%,0 29.3%)}
+.sello b{position:relative;font:800 1.16rem/.95 var(--etq);text-transform:uppercase;color:#fff;letter-spacing:.01em}
+.nota{font-size:.875rem;line-height:1.45;color:var(--suave)}
+
+/* ---------- etiqueta en 30 segundos ---------- */
+.lee .ancho{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);align-items:start}
+.lee h2 em{display:block;font-weight:500;color:var(--terra)}
+.lee .texto p+p{margin-top:1.1em}.lee .texto{margin-top:32px}
+.papel{background:#fff;color:#1d120a;border:2px solid #1d120a;padding:clamp(20px,2.6vw,34px);transform:rotate(1.3deg);box-shadow:0 24px 50px -24px rgb(58 31 13/.45)}
+.papel>h3{font:800 1.9rem/1 var(--etq);letter-spacing:0;text-transform:uppercase;border-bottom:8px solid #1d120a;padding-bottom:10px;margin-bottom:14px}
+.papel .ing{font:600 1.45rem/1.36 var(--etq);letter-spacing:.012em}
+.papel mark{background:#FFD873;color:inherit;padding:.02em .18em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.papel sup,.pasos b.n{display:inline-grid;place-items:center;width:1.55em;height:1.55em;border-radius:50%;background:var(--terra);color:#fff;font:800 .95rem/1 var(--sans);vertical-align:middle;margin:0 .15em}
+.papel sup{font-size:.74rem}
+.pasos{margin-top:22px;border-top:2px solid #1d120a}
+.pasos li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid #1d120a}
+.pasos p{font-size:1rem;line-height:1.5}
+.papel .j{white-space:nowrap}
+.papel .nota{margin-top:16px}
+
+/* ---------- caminos ---------- */
+.caminos{--c:var(--sg);background:var(--c);color:#FFF8EA;transition:background .6s var(--sal)}
+.caminos[data-c=lc]{--c:var(--lc)}.caminos[data-c=al]{--c:var(--al)}
+.caminos .ancho>.guia{margin-top:20px}
+.elige{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(32px,4vw,56px);border-block:2px solid rgb(255 248 234/.5)}
+.elige button{all:unset;box-sizing:border-box;cursor:pointer;padding:22px 24px;font:500 clamp(1.25rem,2vw,1.8rem)/1.12 var(--serif);border-left:2px solid rgb(255 248 234/.5);transition:background .3s,color .3s}
+.elige button:first-child{border-left:0}
+.elige button:hover{background:rgb(255 248 234/.14)}
+.elige button[aria-selected=true]{background:#FFF8EA;color:var(--c);font-weight:800}
+.elige button:focus-visible{outline:3px solid var(--yema);outline-offset:-5px}
+.panel{padding-top:34px}
+.js .panel[hidden]{display:none}
+.panel .guia strong{font-weight:700}
+.panes{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 22px;margin-top:34px}
+.panes img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;background:rgb(0 0 0/.2)}
+.panes h3{font-size:1.24rem;line-height:1.15;font-weight:700;margin-top:13px;letter-spacing:-.01em}
+.panes p{font-size:.975rem;line-height:1.4;margin-top:5px}
+
+.desliza,.pasar{display:none}
+
+/* ---------- te salió ---------- */
+.fallos .ancho{display:grid;grid-template-columns:1.12fr 1fr;gap:20px clamp(40px,6vw,96px)}
+.fallos header{grid-column:1/-1;max-width:900px}
+.fallos header p{margin-top:22px}
+.males{margin-top:26px}
+.males>p{font:500 italic 1.5rem/1 var(--serif);color:var(--suave);margin-bottom:10px}
+.males button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;font:800 clamp(1.65rem,3.1vw,2.7rem)/1.08 var(--serif);letter-spacing:-.02em;padding:13px 0;border-bottom:1px solid #d9c7a8;color:#80695a;transition:color .25s,padding .4s var(--sal)}
+.males button:hover{color:var(--corteza)}
+.males button[aria-selected=true]{color:var(--terra);padding-left:18px}
+.males button:focus-visible{outline:3px solid var(--terra)}
+.cura{margin-top:26px;align-self:start;position:sticky;top:28px;background:var(--avena);border-radius:14px;overflow:hidden}
+.cura img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.cura article>div{padding:26px 28px 30px}
+.cura article+article{border-top:1px solid #d9c7a8}
+.cura h3{font-size:1.6rem}
+.cura p{margin-top:12px;font-size:1.15rem;line-height:1.5}
+.cura .nota{font-size:.95rem;margin-top:16px}
+.js .cura article[hidden]{display:none}
+
+/* ---------- por dentro ---------- */
+.dentro{background:var(--avena);overflow:hidden}
+.dentro .ancho{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,5vw,80px);align-items:center}
+.dentro ul{margin-top:28px}
+.dentro li{padding:13px 0;border-top:1px solid #cdb68d;font-size:1.06rem;line-height:1.5}
+.hojas{display:flex;align-items:center;justify-content:center;padding:20px 0}
+.hojas a{display:block;width:46%;flex:none;transition:transform .5s var(--sal);box-shadow:0 26px 46px -20px rgb(58 31 13/.55)}
+.hojas a:nth-child(1){transform:rotate(-5deg)}.hojas a:nth-child(2){width:54%;margin:0 -14%;z-index:2}.hojas a:nth-child(3){transform:rotate(5deg)}
+.hojas a:nth-child(1):hover{transform:rotate(-5deg) translateX(-24px)}.hojas a:nth-child(3):hover{transform:rotate(5deg) translateX(24px)}
+
+/* ---------- bonos ---------- */
+.bonos ol{margin-top:clamp(36px,5vw,64px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,4.5vw,60px) clamp(32px,6vw,88px)}
+.bonos li{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:26px;align-items:center}
+.bonos li img{box-shadow:0 18px 30px -16px rgb(58 31 13/.6)}
+.bonos h3{font-size:1.75rem}
+.bonos li p{font-size:1.02rem;line-height:1.5;margin-top:10px}
+.bonos li p.duda{font:500 italic 1.2rem/1.3 var(--serif);color:var(--terra);margin-top:8px}
+
+/* ---------- oferta ---------- */
+.oferta{background:var(--corteza-2);color:#FDF1DC}
+.oferta .ancho{display:grid;grid-template-columns:1.05fr minmax(0,460px);gap:clamp(40px,7vw,110px);align-items:center}
+.oferta .precio{font:900 clamp(6rem,14vw,12rem)/.8 var(--etq);color:var(--yema);letter-spacing:-.02em;margin:34px 0 22px}
+.oferta .precio span{font-size:.36em;vertical-align:.92em;margin-right:.14em;letter-spacing:0}
+.oferta .btn{margin-top:30px;font-size:1.25rem;min-height:68px;padding-inline:1.8em}
+.oferta .sellos{position:static;margin-top:38px}
+.tabla{background:#fff;color:#140b05;border:3px solid #140b05;outline:10px solid #fff;padding:12px 16px 16px;font:500 1.06rem/1.3 var(--sans)}
+.tabla h3{font:900 3.2rem/.9 var(--etq);letter-spacing:-.01em;padding-bottom:8px;border-bottom:1px solid}
+.tabla>p{padding:7px 0}
+.tabla dl{border-top:12px solid}
+.tabla dl div{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid #140b05}
+.tabla dd{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tabla dt{font-weight:800}
+.tabla .sub dt{font-weight:400;padding-left:20px}.tabla .sub dd{font-weight:500}
+.tabla .grueso{border-bottom-width:7px}
+.tabla .total{border:0;align-items:baseline;font-size:1.3rem;padding-bottom:0}
+.tabla .total dd{font:900 2.8rem/1 var(--etq)}
+
+.valor{margin-top:30px;font-size:1.2rem;font-weight:500}
+.valor del{font-weight:700;white-space:nowrap}
+del{text-decoration-thickness:.08em;text-decoration-color:var(--terra)}
+.oferta .valor del{text-decoration-color:var(--yema)}
+.oferta .precio{margin-top:18px}
+.plazo{display:inline-block;background:var(--yema);color:var(--corteza);border-radius:8px;padding:10px 16px;margin-bottom:22px;line-height:1.4}
+.calma{margin-top:30px;max-width:36em}
+.calma li{display:grid;grid-template-columns:30px 1fr;gap:14px;padding:14px 0;border-top:1px solid rgb(253 241 220/.28)}
+.calma svg{width:28px;height:28px;color:var(--yema);stroke-width:2}
+.cierre .hoy{margin:-12px 0 28px;font-weight:500}
+.fija del{font-size:.62em;font-weight:700;margin-right:.1em}
+.urge[hidden]{display:none}
+
+/* ---------- para quién ---------- */
+.quien .ancho{display:grid;grid-template-columns:1fr 1fr;gap:clamp(44px,7vw,110px)}
+.quien h2{font-size:clamp(2rem,3.7vw,3.2rem)}
+.quien li{display:grid;grid-template-columns:26px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid #dfcfb1}
+.quien ul{margin-top:22px}
+.quien svg{width:24px;height:24px;margin-top:2px}
+.quien .si svg{color:var(--sg)}.quien .no svg{color:var(--terra)}
+
+/* ---------- muestra ---------- */
+.muestra{background:var(--avena)}
+.muestra .ancho{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,90px);align-items:center}
+.muestra .guia{margin:22px 0 30px}
+.muestra ul{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.muestra li{grid-column:span 2}.muestra li:nth-child(4),.muestra li:nth-child(5){grid-column:span 3}
+.muestra li img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.muestra li:nth-child(n+4) img{aspect-ratio:3/2}
+
+/* ---------- preguntas ---------- */
+.faq .ancho{display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(28px,6vw,90px);align-items:start}
+.faq details{border-bottom:1px solid #dfcfb1}
+.faq details:first-child{border-top:1px solid #dfcfb1}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font:700 1.3rem/1.25 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{flex:none;width:22px;height:22px;color:var(--terra);transition:transform .35s var(--sal)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq details p{padding:0 40px 22px 0;max-width:40em}
+
+/* ---------- cierre ---------- */
+.cierre{background:var(--yema);color:var(--corteza);padding-block:clamp(64px,8vw,112px)}
+.cierre .siete{font:900 clamp(2.9rem,11vw,11.4rem)/.88 var(--etq);text-transform:uppercase;letter-spacing:-.015em}
+.cierre h2{margin:clamp(26px,3.4vw,44px) 0 28px;font-size:clamp(2rem,4vw,3.4rem)}
+footer{background:var(--corteza);color:#E9D6B8;padding:44px 0 56px;font-size:.95rem;line-height:1.6}
+footer p{max-width:78ch}footer p+p{margin-top:12px}
+
+/* ---------- barra de compra en celular ---------- */
+.fija{display:none}
+
+@media(max-width:1100px){.panes{grid-template-columns:repeat(3,1fr)}.bonos li{grid-template-columns:130px 1fr}}
+@media(max-width:820px){
+  .sec{padding-block:72px}
+  .portada{min-height:0}
+  .barra{padding-top:16px}.barra a:last-child{display:none}
+  .lista{padding-top:18px}
+  .lista p{font-size:clamp(1.6rem,7.5vw,3.4rem);line-height:.9}.lista .que{font-size:.95rem;margin-bottom:6px}
+  .frente{display:block;padding-bottom:0}
+  .frente h1{font-size:clamp(2.1rem,9.5vw,3.6rem)}
+  .accion .btn{width:100%}
+  .pan{margin:26px calc(var(--lado)*-1) 0}
+  .pan img{position:static;width:108%;margin:0 0 -5% -2%}
+  .pan .sellos{right:auto;left:var(--lado);bottom:34px}
+  .sello{--s:88px}.sello b{font-size:.98rem}
+  .lee .ancho,.fallos .ancho,.dentro .ancho,.bonos ol,.oferta .ancho,.quien .ancho,.muestra .ancho,.faq .ancho{grid-template-columns:minmax(0,1fr)}
+  .papel{transform:none}
+  .elige{grid-template-columns:1fr}
+  .elige button{border-left:0;border-top:2px solid rgb(255 248 234/.5);padding:17px 16px}.elige button:first-child{border-top:0}
+  .panes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(var(--lado)*-1);padding:0 var(--lado) 14px;scroll-padding-left:var(--lado);scrollbar-color:#FFF8EA transparent;scrollbar-width:thin}
+  .panes li{flex:0 0 62%;scroll-snap-align:start}
+  .js .desliza{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:26px;font-weight:700}
+  .desliza+.carril .panes{margin-top:14px}
+  .desliza span:last-child{font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .carril{position:relative}
+  .js .pasar{all:unset;box-sizing:border-box;cursor:pointer;display:grid;place-items:center;position:absolute;z-index:2;right:-6px;top:calc(31vw - 40px);width:54px;height:54px;border-radius:50%;background:var(--yema);color:var(--corteza);box-shadow:0 8px 18px -4px rgb(0 0 0/.5);transition:opacity .3s,visibility .3s}
+  .pasar svg{width:26px;height:26px}
+  .pasar:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .carril.fin .pasar{opacity:0;visibility:hidden}
+  .carril.invita .panes li>*{animation:asomar 2.6s var(--sal) .4s 3}
+  .carril.invita .pasar svg{animation:empujar 1.3s ease-in-out .4s 6}
+  @keyframes asomar{0%,55%,100%{transform:none}22%{transform:translateX(-64px)}}
+  @keyframes empujar{0%,100%{transform:none}50%{transform:translateX(6px)}}
+  .males button{font-size:1.55rem;padding:12px 0}
+  .males button[aria-selected=true]{padding-left:12px}
+  .cura{position:static;margin-top:4px}.js .cura article:not([hidden]){display:flex;flex-direction:column-reverse}.cura article>div{padding:22px 22px 24px}
+  .hojas a{width:62%}.hojas a:nth-child(2){width:78%;margin:0 -36%}
+  .bonos li{grid-template-columns:112px 1fr;gap:20px;align-items:start}
+  .bonos h3{font-size:1.45rem}
+  .oferta .btn{width:100%}
+  .tabla{margin-inline:10px}.tabla h3{font-size:2.7rem}
+  .fija{display:flex;position:fixed;inset:auto 0 0;z-index:20;align-items:center;gap:16px;justify-content:space-between;background:var(--miga);border-top:1px solid #d9c7a8;padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .45s var(--sal),visibility .45s}
+  .fija.ver{transform:none;visibility:visible}
+  .fija b{font:900 2rem/1 var(--etq);white-space:nowrap}
+  .fija .btn{min-height:50px;padding:.7em 1.2em;font-size:1.05rem;flex:1}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.classList.add('js','anim')</script>
+</head>
+<body>
+
+<header class="portada" id="inicio">
+  <div class="barra">
+    <a class="marca" href="#inicio">Los panes <i>de la salud</i></a>
+    <a href="#libro">Ver el libro y el precio</a>
+  </div>
+  <div class="lista"><p class="que">Ejemplo de etiqueta de un pan industrial:</p><p><s style="--i:0">Harina de trigo refinada</s>, agua, <s style="--i:1">jarabe de glucosa</s>, <s style="--i:2">gluten de trigo</s>, <s style="--i:3">azúcar</s>, <s style="--i:4">aceite de soya</s>, levadura, sal, <s style="--i:5">harina de soya</s>, <s style="--i:6">monoglicéridos y diglicéridos</s>, <s style="--i:7">estearoil lactilato de sodio</s>, <s style="--i:8">propionato de calcio</s>, <s style="--i:9">ácido sórbico</s>, <s style="--i:10">sulfato de calcio</s>, <s style="--i:11">enzimas</s>, <s style="--i:12">ácido ascórbico</s>.</p></div>
+  <div class="frente">
+    <div>
+      <h1><span>El pan de bolsa lleva 16 ingredientes.</span> <span>El tuyo lleva 7.</span></h1>
+      <p class="guia">Un recetario digital con 32 panes caseros sin trigo común ni ultraprocesados. Con medidas exactas y la solución para cuando algo sale mal.</p>
+      <div class="accion">
+        <a class="btn" href="https://pay.hotmart.com/T108924444K?checkoutMode=10">Quiero hacer mi pan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+        <small><del>USD 69</del> <strong>USD 17</strong>, libro + 4 bonos.<br><span class="urge">Precio de lanzamiento hasta el 31 de diciembre.</span></small>
+      </div>
+    </div>
+    <div class="pan">
+      <img src="img/pan.webp" width="1200" height="962" alt="Pan de avena de licuadora cubierto de semillas, con dos rebanadas cortadas" fetchpriority="high">
+      <div class="sellos"><span class="sello"><b>Sin<br>trigo<br>común</b></span><span class="sello"><b>Sin<br>harina<br>blanca</b></span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="sec lee">
+  <div class="ancho">
+    <div>
+      <h2>Puedes volver a comer pan. <em>Solo que no ese pan.</em></h2>
+      <div class="texto guia">
+        <p>Dejaste el pan y lo extrañas cada mañana. O compraste uno «integral», leíste la etiqueta y encontraste una lista de cosas que no tendrías en tu cocina.</p>
+        <p>El problema nunca fue el pan. Fue la harina refinada y todo lo que se le agrega para que dure semanas en una bolsa.</p>
+        <p><strong>El pan de avena de la foto lleva avena, yogur natural, huevos, bicarbonato, polvo de hornear, sal y semillas.</strong> Se licúa, se hornea y te pide 10 minutos de trabajo. Es la receta 1.</p>
+      </div>
+    </div>
+    <div class="papel">
+      <h3>Lee cualquier etiqueta en 30 segundos</h3>
+      <p class="ing">INGREDIENTES: <mark>harina de trigo refinada</mark><span class="j"><sup>1</sup>,</span> agua, <mark>jarabe de glucosa</mark><span class="j"><sup>3</sup>,</span> gluten de trigo, <mark>azúcar</mark><span class="j"><sup>3</sup>,</span> aceite de soya, levadura, sal, harina de soya, <mark>monoglicéridos y diglicéridos, estearoil lactilato de sodio, propionato de calcio, ácido sórbico, sulfato de calcio</mark><span class="j"><sup>2</sup>,</span> enzimas, ácido ascórbico.</p>
+      <ol class="pasos">
+        <li><b class="n">1</b><p><strong>Mira el primer ingrediente.</strong> Si dice «harina de trigo», aunque el paquete diga «integral», es pan blanco con un poco de salvado.</p></li>
+        <li><b class="n">2</b><p><strong>Cuenta.</strong> Un pan casero tiene entre 4 y 8 ingredientes. Más de 12, con nombres que no usarías al cocinar, es un ultraprocesado.</p></li>
+        <li><b class="n">3</b><p><strong>Busca el azúcar escondido.</strong> Jarabe, dextrosa o melaza entre los cinco primeros: ese pan es casi un bizcocho.</p></li>
+      </ol>
+      <p class="nota">Lista de ejemplo de un pan de molde industrial. Cada marca tiene la suya: compárala con la de tu cocina.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec caminos" data-c="sg" id="panes">
+  <div class="ancho">
+    <h2>¿Cuál es tu pan?</h2>
+    <p class="guia">El libro tiene tres caminos. Toca el que más se parece a ti y mira todo lo que vas a poder hornear.</p>
+    <div class="elige" role="tablist" aria-label="Elige tu camino">
+      <button role="tab" id="t-sg" aria-controls="p-sg">Como sin gluten</button>
+      <button role="tab" id="t-lc" aria-controls="p-lc">Cuido los carbohidratos</button>
+      <button role="tab" id="t-al" aria-controls="p-al">Solo quiero pan de verdad</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p-sg" aria-labelledby="t-sg"><p class="guia"><strong>12 panes sin trigo, centeno, cebada ni espelta.</strong> Con avena, garbanzo, maíz, yuca y lentejas. Para quien tiene celiaquía o sensibilidad al gluten, o busca un pan suave como el de siempre.</p><p class="desliza"><span>Desliza para ver los 12 panes</span><span>1 de 12</span></p><div class="carril"><ul class="panes"><li><img src="img/pan-01.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de avena de licuadora</h3><p>10 min de trabajo</p></li><li><img src="img/pan-02.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan plano de garbanzo y romero</h3><p>10 min de trabajo</p></li><li><img src="img/pan-03.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de molde sin gluten con levadura</h3><p>15 min de trabajo</p></li><li><img src="img/pan-04.webp" width="560" height="560" loading="lazy" alt=""><h3>Arepas de maíz y chía</h3><p>25 min de trabajo</p></li><li><img src="img/pan-05.webp" width="560" height="560" loading="lazy" alt=""><h3>Tortillas de garbanzo y espinaca</h3><p>25 min de trabajo</p></li><li><img src="img/pan-06.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de trigo sarraceno fermentado</h3><p>15 min de trabajo</p></li><li><img src="img/pan-07.webp" width="560" height="560" loading="lazy" alt=""><h3>Panecillos de yuca fresca y queso</h3><p>25 min de trabajo</p></li><li><img src="img/pan-08.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de camote y avena</h3><p>15 min de trabajo</p></li><li><img src="img/pan-09.webp" width="560" height="560" loading="lazy" alt=""><h3>Focaccia de garbanzo y tomate</h3><p>15 min de trabajo</p></li><li><img src="img/pan-10.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de lentejas rojas</h3><p>10 min de trabajo</p></li><li><img src="img/pan-11.webp" width="560" height="560" loading="lazy" alt=""><h3>Bagels de avena y yogur</h3><p>20 min de trabajo</p></li><li><img src="img/pan-12.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de banana y avena</h3><p>10 min de trabajo</p></li></ul><button class="pasar" type="button" aria-label="Ver el siguiente pan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button></div></div><div class="panel" role="tabpanel" id="p-lc" aria-labelledby="t-lc"><p class="guia"><strong>12 panes para una alimentación keto o baja en carbohidratos.</strong> Con almendra, linaza, coco, huevo y queso. Todos son también sin gluten.</p><p class="desliza"><span>Desliza para ver los 12 panes</span><span>1 de 12</span></p><div class="carril"><ul class="panes"><li><img src="img/pan-13.webp" width="560" height="560" loading="lazy" alt=""><h3>Bollitos de almendra y psyllium</h3><p>10 min de trabajo</p></li><li><img src="img/pan-14.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan en 90 segundos</h3><p>3 min de trabajo</p></li><li><img src="img/pan-15.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de molde de linaza</h3><p>10 min de trabajo</p></li><li><img src="img/pan-16.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan nube de queso crema</h3><p>15 min de trabajo</p></li><li><img src="img/pan-17.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de coco para sándwich</h3><p>10 min de trabajo</p></li><li><img src="img/pan-18.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de semillas y frutos secos</h3><p>10 min de trabajo</p></li><li><img src="img/pan-19.webp" width="560" height="560" loading="lazy" alt=""><h3>Wraps de huevo y psyllium</h3><p>15 min de trabajo</p></li><li><img src="img/pan-20.webp" width="560" height="560" loading="lazy" alt=""><h3>Base de pizza de coliflor</h3><p>25 min de trabajo</p></li><li><img src="img/pan-21.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de hamburguesa keto</h3><p>15 min de trabajo</p></li><li><img src="img/pan-22.webp" width="560" height="560" loading="lazy" alt=""><h3>Grisines de queso y almendra</h3><p>20 min de trabajo</p></li><li><img src="img/pan-23.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de calabacín y almendra</h3><p>15 min de trabajo</p></li><li><img src="img/pan-24.webp" width="560" height="560" loading="lazy" alt=""><h3>Muffins ingleses de linaza en sartén</h3><p>20 min de trabajo</p></li></ul><button class="pasar" type="button" aria-label="Ver el siguiente pan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button></div></div><div class="panel" role="tabpanel" id="p-al" aria-labelledby="t-al"><p class="guia"><strong>8 panes integrales, con miga y corteza de verdad.</strong> Con espelta y centeno, que contienen gluten. Para quien lo tolera bien y quiere dejar la harina blanca.</p><p class="desliza"><span>Desliza para ver los 8 panes</span><span>1 de 8</span></p><div class="carril"><ul class="panes"><li><img src="img/pan-25.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de espelta sin amasado</h3><p>10 min de trabajo</p></li><li><img src="img/pan-26.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de centeno y semillas</h3><p>15 min de trabajo</p></li><li><img src="img/pan-27.webp" width="560" height="560" loading="lazy" alt=""><h3>Masa madre de centeno: cómo empezarla</h3><p>5 min por día de trabajo</p></li><li><img src="img/pan-28.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan pita de espelta</h3><p>25 min de trabajo</p></li><li><img src="img/pan-29.webp" width="560" height="560" loading="lazy" alt=""><h3>Focaccia de espelta y aceitunas</h3><p>20 min de trabajo</p></li><li><img src="img/pan-30.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan de centeno con cacao y nueces</h3><p>15 min de trabajo</p></li><li><img src="img/pan-31.webp" width="560" height="560" loading="lazy" alt=""><h3>Panecillos de avena y espelta</h3><p>25 min de trabajo</p></li><li><img src="img/pan-32.webp" width="560" height="560" loading="lazy" alt=""><h3>Pan dulce de espelta con manzana y canela</h3><p>15 min de trabajo</p></li></ul><button class="pasar" type="button" aria-label="Ver el siguiente pan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button></div></div>
+  </div>
+</section>
+
+<section class="sec fallos">
+  <div class="ancho">
+    <header>
+      <h2>Las recetas de internet fallan y no te dicen por qué. Estas sí.</h2>
+      <p class="guia">Cada receta termina con un recuadro que se llama «¿Te salió…?». Dice qué pasó y cómo corregirlo. Pruébalo: ¿qué le pasó a tu último pan?</p>
+    </header>
+    <div class="males">
+      <p>¿Te salió…</p>
+      <div role="tablist" aria-label="Problemas del pan" aria-orientation="vertical"><button role="tab" id="m-0" aria-controls="c-0">gomoso por dentro?</button><button role="tab" id="m-1" aria-controls="c-1">plano y denso?</button><button role="tab" id="m-2" aria-controls="c-2">con sabor a huevo?</button><button role="tab" id="m-3" aria-controls="c-3">desmoronado al cortar?</button><button role="tab" id="m-4" aria-controls="c-4">hundido en el centro?</button><button role="tab" id="m-5" aria-controls="c-5">¡morado!?</button></div>
+    </div>
+    <div class="cura"><article role="tabpanel" id="c-0" aria-labelledby="m-0"><img src="img/pan-03.webp" width="560" height="560" loading="lazy" alt=""><div><h3>Gomoso por dentro</h3><p>Lo cortaste tibio o le faltó horno. La próxima vez, 10 minutos más sin molde.</p><p class="nota">Del recuadro de la receta 3: Pan de molde sin gluten con levadura.</p></div></article><article role="tabpanel" id="c-1" aria-labelledby="m-1"><img src="img/pan-01.webp" width="560" height="560" loading="lazy" alt=""><div><h3>Plano y denso</h3><p>El bicarbonato o el polvo de hornear están vencidos, o la mezcla esperó mucho antes de entrar al horno.</p><p class="nota">Del recuadro de la receta 1: Pan de avena de licuadora.</p></div></article><article role="tabpanel" id="c-2" aria-labelledby="m-2"><img src="img/pan-14.webp" width="560" height="560" loading="lazy" alt=""><div><h3>Con sabor a huevo</h3><p>No lo tostaste. El tostado es obligatorio. El orégano o el ajo también ayudan.</p><p class="nota">Del recuadro de la receta 14: Pan en 90 segundos.</p></div></article><article role="tabpanel" id="c-3" aria-labelledby="m-3"><img src="img/pan-18.webp" width="560" height="560" loading="lazy" alt=""><div><h3>Se desmorona al cortar</h3><p>Lo cortaste tibio o le faltó reposo antes de hornear. Usa un cuchillo de sierra.</p><p class="nota">Del recuadro de la receta 18: Pan de semillas y frutos secos.</p></div></article><article role="tabpanel" id="c-4" aria-labelledby="m-4"><img src="img/pan-08.webp" width="560" height="560" loading="lazy" alt=""><div><h3>Hundido en el centro</h3><p>Lo sacaste antes de tiempo. Usa siempre la prueba del palillo.</p><p class="nota">Del recuadro de la receta 8: Pan de camote y avena.</p></div></article><article role="tabpanel" id="c-5" aria-labelledby="m-5"><img src="img/pan-13.webp" width="560" height="560" loading="lazy" alt=""><div><h3>Color morado o gris por dentro</h3><p>Algunas marcas de psyllium reaccionan así con el horno. Es inofensivo; prueba con una marca de psyllium más claro.</p><p class="nota">Del recuadro de la receta 13: Bollitos de almendra y psyllium.</p></div></article></div>
+  </div>
+</section>
+
+<section class="sec dentro">
+  <div class="ancho">
+    <div>
+      <h2>Una receta, una página</h2>
+      <ul>
+        <li><strong>En gramos y en tazas.</strong> Con balanza o sin ella.</li>
+        <li><strong>Dos tiempos.</strong> El que estás tú en la cocina y el que el pan trabaja solo.</li>
+        <li><strong>Con qué reemplazar los ingredientes</strong> que no consigues cerca.</li>
+        <li><strong>Cómo guardarlo y congelarlo</strong> para tener pan toda la semana.</li>
+        <li><strong>En PDF.</strong> Lo lees en el celular o lo imprimes y lo pegas en la cocina.</li>
+      </ul>
+    </div>
+    <div class="hojas">
+      <a href="img/hoja-1.webp" target="_blank" rel="noopener"><img src="img/hoja-1.webp" width="900" height="1274" loading="lazy" alt="Página del libro: test ¿Qué pan es para ti? Abrir en grande"></a>
+      <a href="img/hoja-2.webp" target="_blank" rel="noopener"><img src="img/hoja-2.webp" width="900" height="1274" loading="lazy" alt="Página del libro: receta del pan de avena de licuadora. Abrir en grande"></a>
+      <a href="img/hoja-3.webp" target="_blank" rel="noopener"><img src="img/hoja-3.webp" width="900" height="1274" loading="lazy" alt="Página del libro: receta del pan en 90 segundos. Abrir en grande"></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec bonos">
+  <div class="ancho">
+    <h2>Cuatro bonos para que sí lo hornees</h2>
+    <ol>
+      <li><img src="img/bono-1.webp" width="420" height="594" loading="lazy" alt=""><div><h3>Plan de 4 semanas</h3><p class="duda">«No sé por dónde empezar»</p><p>Qué pan hornear cada semana, de lo más fácil a lo que pide más técnica. Alrededor de una hora de trabajo por semana.</p></div></li>
+      <li><img src="img/bono-2.webp" width="420" height="594" loading="lazy" alt=""><div><h3>Lista de compras y sustitutos</h3><p class="duda">«No encuentro los ingredientes»</p><p>Las cantidades de cada semana ya sumadas, los reemplazos y los nombres de cada ingrediente en distintos países.</p></div></li>
+      <li><img src="img/bono-3.webp" width="420" height="594" loading="lazy" alt=""><div><h3>Mi pan salió mal</h3><p class="duda">«Ya lo intenté y no me salió»</p><p>Los 15 errores más comunes: por qué pasan, cómo salvar el pan que ya horneaste y qué cambiar la próxima vez.</p></div></li>
+      <li><img src="img/bono-4.webp" width="420" height="594" loading="lazy" alt=""><div><h3>5 untables sin azúcar añadida</h3><p class="duda">«¿Y qué le pongo encima?»</p><p>Hummus, queso de yogur, crema de maní, mermelada de chía y crema de cacao y avellanas.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec oferta" id="libro">
+  <div class="ancho">
+    <div>
+      <h2>Tu pan, con una etiqueta que sí puedes leer</h2>
+      <p class="valor">Valor del libro y los 4 bonos: <del>USD 69</del></p>
+      <p class="precio"><span>USD</span>17</p>
+      <p class="plazo urge"><strong>Precio de lanzamiento hasta el 31 de diciembre.</strong> <span class="quedan">Después sube.</span></p>
+      <p class="guia">Pago único por el libro y los 4 bonos. Son unos 53 centavos de dólar por receta, y pagas en la moneda de tu país.</p>
+      <a class="btn claro" href="https://pay.hotmart.com/T108924444K?checkoutMode=10">Comprar por USD&nbsp;17 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+      <ul class="calma">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg><span><strong>Garantía de 7 días.</strong> Si el libro no es para ti, pides la devolución dentro de ese plazo y recuperas tu dinero.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14v9H5zM8 11V8a4 4 0 0 1 8 0v3"/></svg><span><strong>Pago seguro.</strong> Tus datos se procesan en una plataforma de pago protegida.</span></li>
+      </ul>
+    </div>
+    <div class="tabla">
+      <h3>Información del libro</h3>
+      <p>Porción: 1 recetario digital en PDF (45 páginas)</p>
+      <dl>
+        <div><dt>Panes caseros</dt><dd>32</dd></div>
+        <div class="sub"><dt>Sin gluten</dt><dd>12</dd></div>
+        <div class="sub"><dt>Bajos en carbohidratos</dt><dd>12</dd></div>
+        <div class="sub"><dt>Integrales, con gluten</dt><dd>8</dd></div>
+        <div><dt>Errores con su solución</dt><dd>96</dd></div>
+        <div class="grueso"><dt>Guía de ingredientes y sustitutos</dt><dd>Sí</dd></div>
+        <div><dt>Bonos incluidos</dt><dd>4</dd></div>
+        <div class="sub"><dt>Plan de 4 semanas</dt><dd>7 pág.</dd></div>
+        <div class="sub"><dt>Lista de compras y sustitutos</dt><dd>10 pág.</dd></div>
+        <div class="sub"><dt>Mi pan salió mal</dt><dd>10 pág.</dd></div>
+        <div class="sub"><dt>5 untables sin azúcar añadida</dt><dd>7 pág.</dd></div>
+        <div class="grueso"><dt>Harina de trigo común</dt><dd>0 g</dd></div>
+        <div><dt>Valor de referencia</dt><dd><del>USD 69</del></dd></div>
+        <div class="total"><dt>Pagas hoy</dt><dd>USD 17</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec quien">
+  <div class="ancho">
+    <div class="si">
+      <h2>Es para ti si…</h2>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Extrañas el pan, pero no quieres volver al de bolsa.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Ya probaste recetas y el pan te quedó gomoso, plano o se desmoronó.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Tienes poco tiempo. Hay un pan que se hace en 90 segundos de microondas y otros que no se amasan.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Quieres cocinar con lo que venden en tu supermercado o en una tienda naturista.</span></li>
+      </ul>
+    </div>
+    <div class="no">
+      <h2>No es para ti si…</h2>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Buscas un libro impreso. Es digital: no se envía nada a tu casa.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Esperas un tratamiento médico. Es un libro de cocina y no reemplaza a tu médico o nutricionista.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Tienes celiaquía o alergia al trigo y quieres usar las 32 recetas. Las 8 integrales llevan espelta o centeno, que tienen gluten, y la espelta es un tipo de trigo. Las otras 24 no llevan gluten.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec muestra">
+  <div class="ancho">
+    <div>
+      <h2>¿Todavía dudas? Hornea primero.</h2>
+      <p class="guia">Llévate 5 recetas completas del libro, gratis. Haz una este fin de semana y decide con el pan en la mano.</p>
+      <a class="btn" href="https://drive.google.com/file/d/1wLTSIjySCDpwrivyCXhO1mQA4xTZKaXL/view" target="_blank" rel="noopener">Ver las 5 recetas gratis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+    </div>
+    <ul><li><img src="img/pan-01.webp" width="560" height="560" loading="lazy" alt="Pan de avena de licuadora"></li><li><img src="img/pan-13.webp" width="560" height="560" loading="lazy" alt="Bollitos de almendra y psyllium"></li><li><img src="img/pan-25.webp" width="560" height="560" loading="lazy" alt="Pan de espelta sin amasado"></li><li><img src="img/pan-02.webp" width="560" height="560" loading="lazy" alt="Pan plano de garbanzo y romero"></li><li><img src="img/pan-14.webp" width="560" height="560" loading="lazy" alt="Pan en 90 segundos"></li></ul>
+  </div>
+</section>
+
+<section class="sec faq">
+  <div class="ancho">
+    <h2>Antes de comprar</h2>
+    <div><details><summary>¿Cómo recibo el libro?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Pagas en línea y recibes por correo el acceso para descargar el libro y los 4 bonos. Todo es digital, en PDF: lo abres en el celular, la tableta o la computadora, o lo imprimes.</p></details><details><summary>¿En qué moneda pago?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>En la de tu país. El precio es USD 17 y, al pagar, lo ves convertido a tu moneda. Los medios de pago cambian según el país, y en algunos se suman impuestos o tarifas locales.</p></details><details><summary>¿Y si no me gusta?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Tienes 7 días de garantía desde la compra. Si el libro no es para ti, pides la devolución dentro de ese plazo y recuperas tu dinero.</p></details><details><summary>¿Voy a conseguir los ingredientes?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>La mayoría están en el supermercado: avena, huevos, yogur, harina de maíz, lentejas. Otros, como el psyllium o la harina de almendra, se venden en tiendas naturistas, farmacias o por internet. El libro te dice dónde buscarlos y con qué reemplazarlos cuando se puede.</p></details><details><summary>Nunca hice pan. ¿Por dónde empiezo?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Por la receta más fácil de tu camino: pan de avena de licuadora, pan en 90 segundos o pan de espelta sin amasado. Antes de hornear, lee las 7 reglas del libro: casi todos los fracasos vienen de saltarse una.</p></details><details><summary>No tengo horno. ¿Me sirve?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Solo en parte. Las arepas, las tortillas de garbanzo, los wraps de huevo y los muffins ingleses se hacen en sartén, y el pan en 90 segundos, en microondas. La mayoría de las otras recetas necesita horno.</p></details><details><summary>Tengo celiaquía. ¿Qué recetas puedo usar?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Las 24 de los caminos «sin gluten» y «bajo en carbohidratos», siempre con avena y otros ingredientes certificados sin gluten y cuidando la contaminación cruzada. Las 8 integrales llevan espelta o centeno: no son aptas para ti.</p></details></div>
+  </div>
+</section>
+
+<section class="cierre" id="cierre">
+  <div class="ancho">
+    <p class="siete">Avena, yogur natural, huevos, bicarbonato, polvo de hornear, sal, semillas.</p>
+    <h2>Eso es todo. Eso es pan.</h2>
+    <p class="guia hoy">Si compras hoy, hoy mismo puedes hacer el primero: el pan en 90 segundos lleva 3 minutos de trabajo y un microondas.</p>
+    <div class="accion">
+      <a class="btn" href="https://pay.hotmart.com/T108924444K?checkoutMode=10">Quiero hacer mi pan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+      <small><del>USD 69</del> <strong>USD 17</strong>, libro + 4 bonos.<br><span class="urge">Precio de lanzamiento hasta el 31 de diciembre.</span></small>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="ancho">
+  <p>© 2026 Editorial Creando Conciencia. Los panes de la salud, colección Creando Conciencia en la Cocina.</p>
+  <p>Este material es educativo y no reemplaza el consejo de tu médico o nutricionista. Los valores nutricionales son aproximados. Si tienes celiaquía, usa avena certificada sin gluten y evita la contaminación cruzada.</p>
+  <p>Las fotografías son imágenes ilustrativas creadas con inteligencia artificial bajo dirección artística. Tu pan puede verse distinto.</p>
+</div></footer>
+
+<div class="fija"><b><del>69</del> USD 17</b><a class="btn" href="https://pay.hotmart.com/T108924444K?checkoutMode=10">Quiero el libro</a></div>
+
+<script>
+(function(){
+  var usado=false;
+  // pestañas (caminos y problemas), también con las flechas del teclado
+  document.querySelectorAll('[role=tablist]').forEach(function(l){
+    var t=[].slice.call(l.querySelectorAll('[role=tab]')),sec=l.closest('.caminos');
+    function ir(b,foco){
+      t.forEach(function(x){var s=x===b;x.setAttribute('aria-selected',s);x.tabIndex=s?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!s});
+      if(sec)sec.dataset.c=b.id.slice(2);
+      if(foco)b.focus();
+    }
+    t.forEach(function(b,i){
+      b.addEventListener('click',function(){ir(b)});
+      b.addEventListener('keydown',function(e){var d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();ir(t[(i+d+t.length)%t.length],true)}});
+    });
+    ir(t[0]);
+  });
+  // carrusel del celular: se asoma solo hasta que la persona lo desliza
+  document.querySelectorAll('.carril').forEach(function(c){
+    var u=c.querySelector('.panes'),n=u.children.length,num=c.previousElementSibling.lastElementChild;
+    function paso(){return u.children[1].offsetLeft-u.children[0].offsetLeft}
+    u.addEventListener('scroll',function(){
+      var fin=u.scrollLeft+u.clientWidth>=u.scrollWidth-8;
+      c.classList.toggle('fin',fin);
+      if(u.scrollLeft>12)usado=true,document.querySelectorAll('.carril').forEach(function(x){x.classList.remove('invita')});
+      num.textContent=(fin?n:Math.min(n,Math.round(u.scrollLeft/paso())+1))+' de '+n;
+    },{passive:true});
+    c.querySelector('.pasar').addEventListener('click',function(){u.scrollBy({left:paso(),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+    new IntersectionObserver(function(es){c.classList.toggle('invita',es[0].isIntersecting&&!usado)},{threshold:.5}).observe(c);
+  });
+  // urgencia: fecha fija e igual para todos; al vencer, estos avisos desaparecen solos
+  var dias=Math.ceil((new Date('2026-12-31T23:59:59')-new Date())/864e5);
+  document.querySelectorAll('.urge').forEach(function(x){x.hidden=dias<1});
+  document.querySelector('.quedan').textContent=dias===1?'Hoy es el último día.':'Quedan '+dias+' días. Después sube.';
+  // barra de compra del celular: se oculta donde ya hay un botón de compra a la vista
+  var f=document.querySelector('.fija'),v=new Set();
+  var o=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?v.add(e.target):v.delete(e.target)});f.classList.toggle('ver',v.size===0)},{threshold:.02});
+  ['inicio','libro','cierre'].forEach(function(i){o.observe(document.getElementById(i))});
+  o.observe(document.querySelector('footer'));
+})();
+</script>
+</body>
+</html>
