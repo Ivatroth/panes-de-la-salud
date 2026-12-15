@@ -151,6 +151,14 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:.08em}
 .bonos h3{font-size:1.75rem}
 .bonos li p{font-size:1.02rem;line-height:1.5;margin-top:10px}
 .bonos li p.duda{font:500 italic 1.2rem/1.3 var(--serif);color:var(--terra);margin-top:8px}
+/* regalo de fiestas: se oculta solo después de la fecha */
+.regalo{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:clamp(22px,3vw,40px);align-items:center;margin-top:clamp(44px,5.5vw,72px);padding:clamp(22px,3vw,40px);background:var(--corteza);color:#FFF6E2;border-radius:14px}
+.regalo img{box-shadow:0 18px 30px -16px rgb(0 0 0/.7);outline:1px solid rgb(255 246 226/.3)}
+.regalo .cinta{display:inline-block;font:800 1.05rem/1 var(--etq);text-transform:uppercase;letter-spacing:.05em;background:var(--yema);color:var(--corteza);padding:7px 12px;border-radius:4px}
+.regalo h3{font-size:clamp(1.75rem,2.6vw,2.3rem);margin-top:14px}
+.regalo p.duda{font:500 italic 1.2rem/1.3 var(--serif);color:var(--yema);margin-top:8px}
+.regalo p{font-size:1.05rem;line-height:1.55;margin-top:10px;max-width:46em}
+.js .fiestas[hidden]{display:none}
 
 /* ---------- oferta ---------- */
 .oferta{background:var(--corteza-2);color:#FDF1DC}
@@ -264,6 +272,7 @@ footer p{max-width:78ch}footer p+p{margin-top:12px}
   .hojas a{width:62%}.hojas a:nth-child(2){width:78%;margin:0 -36%}
   .bonos li{grid-template-columns:112px 1fr;gap:20px;align-items:start}
   .bonos h3{font-size:1.45rem}
+  .regalo{grid-template-columns:112px 1fr;gap:20px;align-items:start}
   .oferta .btn{width:100%}
   .tabla{margin-inline:10px}.tabla h3{font-size:2.7rem}
   .fija{display:flex;position:fixed;inset:auto 0 0;z-index:20;align-items:center;gap:16px;justify-content:space-between;background:var(--miga);border-top:1px solid #d9c7a8;padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .45s var(--sal),visibility .45s}
@@ -297,7 +306,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a|
       <p class="guia">Un recetario digital con 32 panes caseros sin trigo común ni ultraprocesados. Con medidas exactas y la solución para cuando algo sale mal.</p>
       <div class="accion">
         <a class="btn" href="https://pay.hotmart.com/T108924444K?checkoutMode=10">Quiero hacer mi pan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
-        <small><del>USD 69</del> <strong>USD 17</strong>, libro + 4 bonos.<br><span class="urge">Precio de lanzamiento hasta el 31 de diciembre.</span></small>
+        <small><del>USD 69</del> <strong>USD 17</strong>, libro + 4 bonos<span class="fiestas"> + regalo de fiestas</span>.<br><span class="urge">Precio de lanzamiento hasta el 31 de diciembre.</span></small>
       </div>
     </div>
     <div class="pan">
@@ -387,6 +396,15 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a|
       <li><img src="img/bono-3.webp" width="420" height="594" loading="lazy" alt=""><div><h3>Mi pan salió mal</h3><p class="duda">«Ya lo intenté y no me salió»</p><p>Los 15 errores más comunes: por qué pasan, cómo salvar el pan que ya horneaste y qué cambiar la próxima vez.</p></div></li>
       <li><img src="img/bono-4.webp" width="420" height="594" loading="lazy" alt=""><div><h3>5 untables sin azúcar añadida</h3><p class="duda">«¿Y qué le pongo encima?»</p><p>Hummus, queso de yogur, crema de maní, mermelada de chía y crema de cacao y avellanas.</p></div></li>
     </ol>
+    <div class="regalo fiestas">
+      <img src="img/bono-5.webp" width="420" height="594" loading="lazy" alt="">
+      <div>
+        <span class="cinta">Regalo de fiestas · solo hasta el 31 de diciembre</span>
+        <h3>Postres de fiestas</h3>
+        <p class="duda">«¿Y el postre de Navidad?»</p>
+        <p>Seis postres sin harina común y sin azúcar añadida: trufas de cacao, turrón, budín navideño, galletas de especias, tarta fría de frutos rojos y tarta de manzana. Con un plan para tenerlos listos sin apuro. Si compras antes del 31 de diciembre, te lo llevas junto con el libro y es tuyo para siempre.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -397,7 +415,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a|
       <p class="valor">Valor del libro y los 4 bonos: <del>USD 69</del></p>
       <p class="precio"><span>USD</span>17</p>
       <p class="plazo urge"><strong>Precio de lanzamiento hasta el 31 de diciembre.</strong> <span class="quedan">Después sube.</span></p>
-      <p class="guia">Pago único por el libro y los 4 bonos. Son unos 53 centavos de dólar por receta, y pagas en la moneda de tu país.</p>
+      <p class="guia">Pago único por el libro y los 4 bonos. Son unos 53 centavos de dólar por receta, y pagas en la moneda de tu país.<span class="fiestas"> Hasta el 31 de diciembre te llevas también los postres de fiestas.</span></p>
       <a class="btn claro" href="https://pay.hotmart.com/T108924444K?checkoutMode=10">Comprar por USD&nbsp;17 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
       <ul class="calma">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg><span><strong>Garantía de 7 días.</strong> Si el libro no es para ti, pides la devolución dentro de ese plazo y recuperas tu dinero.</span></li>
@@ -419,6 +437,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a|
         <div class="sub"><dt>Lista de compras y sustitutos</dt><dd>10 pág.</dd></div>
         <div class="sub"><dt>Mi pan salió mal</dt><dd>10 pág.</dd></div>
         <div class="sub"><dt>5 untables sin azúcar añadida</dt><dd>7 pág.</dd></div>
+        <div class="fiestas"><dt>Regalo de fiestas: 6 postres</dt><dd>8 pág.</dd></div>
         <div class="grueso"><dt>Harina de trigo común</dt><dd>0 g</dd></div>
         <div><dt>Valor de referencia</dt><dd><del>USD 69</del></dd></div>
         <div class="total"><dt>Pagas hoy</dt><dd>USD 17</dd></div>
@@ -474,7 +493,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a|
     <p class="guia hoy">Si compras hoy, hoy mismo puedes hacer el primero: el pan en 90 segundos lleva 3 minutos de trabajo y un microondas.</p>
     <div class="accion">
       <a class="btn" href="https://pay.hotmart.com/T108924444K?checkoutMode=10">Quiero hacer mi pan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
-      <small><del>USD 69</del> <strong>USD 17</strong>, libro + 4 bonos.<br><span class="urge">Precio de lanzamiento hasta el 31 de diciembre.</span></small>
+      <small><del>USD 69</del> <strong>USD 17</strong>, libro + 4 bonos<span class="fiestas"> + regalo de fiestas</span>.<br><span class="urge">Precio de lanzamiento hasta el 31 de diciembre.</span></small>
     </div>
   </div>
 </section>
@@ -526,6 +545,8 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a|
   var dias=Math.ceil((new Date('2026-12-31T23:59:59')-new Date())/864e5);
   document.querySelectorAll('.urge').forEach(function(x){x.hidden=dias<1});
   document.querySelector('.quedan').textContent=dias===1?'Hoy es el último día.':'Quedan '+dias+' días. Después sube.';
+  // regalo de fiestas: desaparece solo cuando termina el último día
+  if(new Date()>new Date('2026-12-31T23:59:59'))document.querySelectorAll('.fiestas').forEach(function(x){x.hidden=true});
   // barra de compra del celular: se oculta donde ya hay un botón de compra a la vista
   var f=document.querySelector('.fija'),v=new Set();
   var o=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?v.add(e.target):v.delete(e.target)});f.classList.toggle('ver',v.size===0)},{threshold:.02});
