@@ -69,6 +69,9 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:.08em}
 .frente h1{font-size:clamp(2.35rem,min(3.9vw,6.6vh),4.4rem);line-height:.98}
 .frente h1 span{display:block}
 .antetitulo{font:600 1rem/1.4 var(--sans);margin:clamp(16px,2.6vh,30px) 0 12px}
+.gancho{position:absolute;top:clamp(70px,10vh,110px);right:var(--lado);z-index:3;display:flex;align-items:center;gap:14px;max-width:340px;padding:14px 18px 14px 14px;background:var(--corteza);color:#FFF6E2;border-radius:12px;text-decoration:none;box-shadow:0 18px 30px -14px rgb(58 31 13/.6);transform:rotate(2deg)}
+.gancho img{flex:none;width:62px;height:auto;border-radius:3px;box-shadow:0 8px 14px -6px rgb(0 0 0/.6)}
+.gancho span{font:500 .98rem/1.35 var(--sans)}.gancho b{display:block;font:800 1.2rem/1.05 var(--etq);text-transform:uppercase;letter-spacing:.02em;color:var(--yema);margin-bottom:4px}
 .frente .guia{margin:14px 0 20px;max-width:31em;font-weight:500;font-size:clamp(1.05rem,1.35vw,1.2rem);line-height:1.45}
 .accion{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
 .accion small{font-size:1rem;line-height:1.35;font-weight:500}
@@ -239,6 +242,7 @@ footer p{max-width:78ch}footer p+p{margin-top:12px}
   .lista p{font-size:clamp(1.6rem,7.5vw,3.4rem);line-height:.9}.lista .que{font-size:.95rem;margin-bottom:6px}
   .frente{display:block;padding-bottom:0}
   .frente h1{font-size:clamp(2.1rem,9.5vw,3.6rem)}
+  .gancho{position:static;transform:none;max-width:none;margin:14px 0 4px;padding:10px 14px 10px 10px}.gancho img{width:46px}.gancho b{font-size:1.05rem}.gancho span{font-size:.92rem}
   .accion .btn{width:100%}
   .pan{margin:26px calc(var(--lado)*-1) 0}
   .pan img{position:static;width:108%;margin:0 0 -5% -2%}
@@ -308,6 +312,7 @@ s.setAttribute('data-goatcounter','https://panesdelasalud.goatcounter.com/count'
   </div>
   <div class="frente">
     <div>
+      <a class="gancho fiestas" href="#regalo"><img src="img/bono-5.webp" width="420" height="594" alt=""><span><b>De regalo: 6 postres de fiestas</b> sin harina común ni azúcar añadida. Solo si compras hasta el 31 de diciembre.</span></a>
       <p class="antetitulo">El pan de bolsa lleva 16 ingredientes. El tuyo lleva 7.</p>
       <h1>Vuelve a comer pan casero, sin harina blanca y con ingredientes que conoces.</h1>
       <p class="guia">32 panes sin trigo común, con medidas exactas y la solución para cuando algo sale mal. El primero lo haces hoy: hay uno de 90 segundos en el microondas.</p>
@@ -404,7 +409,7 @@ s.setAttribute('data-goatcounter','https://panesdelasalud.goatcounter.com/count'
       <li><img src="img/bono-3.webp" width="420" height="594" loading="lazy" alt=""><div><h3>Mi pan salió mal</h3><p class="duda">«Ya lo intenté y no me salió»</p><p>Los 15 errores más comunes: por qué pasan, cómo salvar el pan que ya horneaste y qué cambiar la próxima vez.</p></div></li>
       <li><img src="img/bono-4.webp" width="420" height="594" loading="lazy" alt=""><div><h3>5 untables sin azúcar añadida</h3><p class="duda">«¿Y qué le pongo encima?»</p><p>Hummus, queso de yogur, crema de maní, mermelada de chía y crema de cacao y avellanas.</p></div></li>
     </ol>
-    <div class="regalo fiestas">
+    <div class="regalo fiestas" id="regalo">
       <img src="img/bono-5.webp" width="420" height="594" loading="lazy" alt="">
       <div>
         <span class="cinta">Regalo de fiestas · solo hasta el 31 de diciembre</span>
